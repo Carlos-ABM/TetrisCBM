@@ -1,0 +1,38 @@
+# Archivos compilados
+*.class
+
+# Archivos JAR/WAR/EAR generados
+*.jar
+*.war
+*.ear
+
+# Carpeta de compilación
+build/
+dist/
+out/
+target/
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+*.bak
+
+# Configuración local del IDE
+.idea/
+.vscode/
+nbproject/private/
+
+# Configuración del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración locales
+*.local
+.env
+.env.*
+
+# Cachés
+.cache/
